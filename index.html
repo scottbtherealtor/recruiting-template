@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TalentForge Recruiting</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="logo" href="#">TalentForge</a>
+        <nav>
+          <a href="#roles">Open Roles</a>
+          <a href="#process">Hiring Process</a>
+          <a href="#testimonials">Team Stories</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="btn btn-primary">Apply Now</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-content">
+          <div>
+            <p class="eyebrow">Recruiting made human</p>
+            <h1>Find your next mission-driven role.</h1>
+            <p class="lead">
+              We connect ambitious people with teams building products that matter.
+              Explore curated openings across engineering, product, design, and
+              operations.
+            </p>
+            <div class="hero-actions">
+              <button class="btn btn-primary">Browse Jobs</button>
+              <button class="btn btn-secondary">Meet Recruiters</button>
+            </div>
+            <div class="metrics">
+              <article>
+                <strong>400+</strong>
+                <span>Candidates placed</span>
+              </article>
+              <article>
+                <strong>95%</strong>
+                <span>Offer acceptance</span>
+              </article>
+              <article>
+                <strong>12 days</strong>
+                <span>Avg. time to shortlist</span>
+              </article>
+            </div>
+          </div>
+          <aside class="hero-card">
+            <h2>Featured Role</h2>
+            <h3>Senior Frontend Engineer</h3>
+            <p>Remote (US) · $145k–$180k · Full-time</p>
+            <ul>
+              <li>Build delightful product experiences with React.</li>
+              <li>Partner closely with product and design.</li>
+              <li>Drive accessibility and performance best practices.</li>
+            </ul>
+            <button class="btn btn-primary full-width">View Details</button>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="roles">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Open Roles</h2>
+            <p>Fresh opportunities updated weekly.</p>
+          </div>
+          <div class="role-grid">
+            <article class="role-card">
+              <span class="badge">Engineering</span>
+              <h3>Backend Engineer</h3>
+              <p>Berlin · Hybrid · Series B SaaS</p>
+              <a href="#">View job →</a>
+            </article>
+            <article class="role-card">
+              <span class="badge">Product</span>
+              <h3>Senior Product Manager</h3>
+              <p>London · On-site · Fintech scaleup</p>
+              <a href="#">View job →</a>
+            </article>
+            <article class="role-card">
+              <span class="badge">Design</span>
+              <h3>Product Designer</h3>
+              <p>Remote · Contract · B2B AI startup</p>
+              <a href="#">View job →</a>
+            </article>
+            <article class="role-card">
+              <span class="badge">Operations</span>
+              <h3>People Operations Lead</h3>
+              <p>New York · Hybrid · Healthtech</p>
+              <a href="#">View job →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section muted" id="process">
+        <div class="container">
+          <div class="section-heading">
+            <h2>A clear hiring process</h2>
+            <p>We keep candidates informed at every step.</p>
+          </div>
+          <div class="timeline">
+            <article><strong>1</strong><p>Intro call to align goals and culture fit.</p></article>
+            <article><strong>2</strong><p>Portfolio or technical deep-dive interview.</p></article>
+            <article><strong>3</strong><p>Team panel focused on collaboration and impact.</p></article>
+            <article><strong>4</strong><p>Decision + offer support within 48 hours.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="testimonials">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Candidate stories</h2>
+            <p>What people say about working with TalentForge.</p>
+          </div>
+          <div class="testimonials">
+            <blockquote>
+              “I went from first call to signed offer in under three weeks—and felt
+              supported the entire way.”
+              <cite>— Alex, Staff Engineer</cite>
+            </blockquote>
+            <blockquote>
+              “Transparent feedback and amazing prep sessions. I felt genuinely ready
+              for each interview stage.”
+              <cite>— Sam, Product Manager</cite>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta" id="contact">
+        <div class="container cta-content">
+          <div>
+            <h2>Ready to make your next hire or move?</h2>
+            <p>Send your role brief or resume and we’ll reach out within 24 hours.</p>
+          </div>
+          <form id="lead-form" class="lead-form">
+            <label>
+              Work email
+              <input type="email" name="email" placeholder="you@company.com" required />
+            </label>
+            <label>
+              What are you looking for?
+              <select name="interest" required>
+                <option value="" selected disabled>Select one</option>
+                <option value="hiring">I’m hiring</option>
+                <option value="job">I’m job searching</option>
+                <option value="both">Both</option>
+              </select>
+            </label>
+            <button class="btn btn-primary" type="submit">Get in touch</button>
+            <p id="form-message" class="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 TalentForge Recruiting. Built for demo purposes.</p>
+        <div class="footer-links">
+          <a href="#">LinkedIn</a>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
